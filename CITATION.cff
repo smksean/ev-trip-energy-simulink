@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this MATLAB/Simulink project, cite this repository and the input dataset."
+type: software
+authors:
+  - family-names: Afamefuna
+    given-names: Sean Eromosele
+title: EV trip energy estimation with MATLAB and Simulink
+url: https://github.com/smksean/ev-trip-energy-simulink
